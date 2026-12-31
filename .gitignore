@@ -1,0 +1,15 @@
+# Never commit anything made from a game
+*_tg.bin
+*_tg.txt
+*.npz
+*.pak
+*.wem
+*.bnk
+*.hkx
+*.tae
+*.wav
+moves.json
+Setup error.txt
+__pycache__/
+bin/
+obj/

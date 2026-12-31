@@ -1,0 +1,87 @@
+Elden Combat in Tainted Grail 0.38.1
+Elden Ring style combat for Tainted Grail: The Fall of Avalon. Third person.
+
+YOU NEED
+- Tainted Grail: The Fall of Avalon on Steam's "mono" branch
+  (Steam: right-click the game, Properties, Betas, choose mono)
+- BepInEx 5.4.23.5 or newer 5.x (not 6), for 64-bit Mono games
+- Your own installed copy of ELDEN RING. The DLC is not needed.
+- Windows, and about 3 GB free for a few minutes
+
+INSTALL
+With Vortex: install the zip, enable and deploy it, then go to step 2.
+By hand:
+1. Extract the zip into the game's BepInEx\plugins folder, so that there is a BepInEx\plugins\ERCombatTG.
+2. Close the game. Open BepInEx\plugins\ERCombatTG and double-click "Elden Ring Combat Setup.bat".
+   It makes the animations and sounds from your ELDEN RING, which is only read. About five to ten minutes, once.
+3. Start the game.
+The mod contains no ELDEN RING files. What the setup makes is for you alone: please do not share or upload it.
+If something goes wrong, "Setup error.txt" in the same folder says what. Your game is left as it was.
+
+WHAT IT DOES
+- ELDEN RING's attacks, stances and timing for swords, greatswords, daggers, axes, maces, hammers, polearms, fists,
+  staves and wands; two weapons at once; one or two hands on any melee weapon; bows drawn and aimed as there.
+- Rolls by weight, jump attacks, guard counters, parries, ripostes, backstabs, charged and running heavies.
+- Weapon skills on LT / L2, some of them for one weapon alone.
+- Target lock, movement in any direction, ELDEN RING's controls for keyboard and controller, with matching button prompts.
+- Spell casting, falling, dying, resting, footsteps.
+Enemies and bosses fight as the game made them. First person is left alone.
+
+Controller (Xbox / PlayStation), ELDEN RING's layout:
+  RB / R1  light attack             LB / L1  block, or left-hand spell
+  RT / R2  power attack, hold = charge   LT / L2  weapon skill (with a bow: aim)
+  B / Circle  tap = dodge, hold = sprint   A / Cross  jump
+  Y / Triangle  interact, loot, dismount   X / Square  use quick item
+  Left stick click  crouch          Right stick click  lock on (flick to switch)
+  D-pad left  quick wheel (press again or B to close; left stick picks, A selects)    right  next quick item    up  first/third person    down  draw or put away weapon
+  With a bow: RB draws and shoots, LT aims, RT is the Mighty Shot. Y + LT is the Wyrd power, with any weapon.
+
+Settings: BepInEx/config/ercombattg.cfg (restart the game after editing)
+  [Animations] Enabled = false     back to the game's own animations
+  [Animations] Rolls = false       back to the game's own dodge
+  [Animations] Stance = false      back to the game's own standing and running
+  [Animations] Unarmed = false     the game's own when the weapon is put away
+  [Animations] Crouch = false      the game's own crouching
+  [Animations] SpecialAttacks = false   no guard counter or heavy jump attack
+  [Animations] QuickHeavy = false  the game's own long wind-up, held until you let go
+  [Controls] DodgeOnPress = true   dodge the moment the button goes down; sprinting then begins with a dodge
+  [Dodge] AnyStamina = false       the game's rule: the whole stamina cost or no dodge
+  [Sounds] Swings / Rolls = false  the game's own sounds. SwingVolume / RollVolume: 0.5 = half, 2 = double
+  [Animations] Falls = false       the game's own falling and landing
+  [Animations] CloseHits = false   only the weapon itself hits
+  [Animations] Deaths = false      the game's ragdoll
+  [Animations] Killmoves = false   no special kills: enemies die from the blow itself
+  [Animations] FollowThrough = false   blows end on the enemy, as the game has it
+  [Animations] StepLength = 1      how far attacks carry you
+  [Weapons] Greatswords = Greatsword | Colossal | Off   (Colossal is slower and heavier)
+  [Weapons] Axes = false / Blunt = false   back to the game's own axe or blunt weapon attacks
+  [Weapons] Polearms = Auto | Halberd | Spear | Off
+  [Weapons] Grips = false          no changing of grip
+  [Weapons] GripHands = false      the left hand is not fitted to the handle
+  [Weapons] PairedWeapons = false  two swords, axes or maces: back to the game's own
+  [Weapons] Fists = false / PairedDaggers = false   back to the game's own
+  [Weapons] Bows = false           back to the game's own archery animations
+  [Weapons] Daggers = false        back to the game's own dagger attacks
+  [Controls] EldenRingKeys = false   back to the game's own keys
+  [Controls] EldenRingController = false   back to the game's own controller buttons
+  [Controls] DodgeSprintKey / PowerAttackKey / BlockKey   choose other keys
+  [Controls] ButtonPrompts = false     the keys shown on the screen are not adjusted to these controls
+  [Animations] Resting = false     no sitting down to rest
+  [Sounds] Footsteps = false / FootstepVolume   the game's own footsteps; how loud
+  [Other mods] KeepSheathedWeapons = false   those weapons vanish while the hands are needed
+  [Controls] TapSeconds = 0.22     let go sooner = dodge, hold longer = sprint
+  [Animations] RunningHeavy = false   a power attack while sprinting stops and winds up first, as before
+  [Camera] DirectionalMovement = false   he faces where the camera looks again
+  [Camera] TargetLock = false      no target lock
+  [Camera] SprintFollow = false    the camera stays where you leave it while sprinting (SprintFollowSpeed: how fast it turns)
+  [Camera] LockKey / LockPad       which key, mouse button or gamepad button locks on
+  [Camera] TurnSpeed / LockRange / LockNext   turning speed, reach, move on to the next enemy after a kill
+
+UNINSTALL
+Delete BepInEx\plugins\ERCombatTG and BepInEx\ERCombatTG. Nothing is written into your saves.
+
+CREDITS
+Combat rules and the ELDEN RING file readers: Funny-Bones' ELDEN-RING-Combat-Rewrite (MIT, (c) 2026 Funny-Bones and
+contributors; Setup\er\LICENSE.md). ww2ogg by Adam Gashlin (Setup\er\ww2ogg\COPYING).
+Python, NumPy, miniaudio and zstandard come with their own licences in Setup\python and Setup\lib.
+Not made or approved by FromSoftware, Bandai Namco, Awaken Realms or Questline.
